@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "MyFont";
+  src: url("/Fonts/TTF/BeVietnamPro-Variable.ttf") format("truetype"),
+    url("/Fonts/OTF/BeVietnamPro-Black.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MyFont";
+  src: url("/Fonts/OTF/BeVietnamPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+html,
+body,
+#root {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "MyFont", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.ant-btn-primary {
+  @apply font-semibold;
+}
+
+.ant-btn-primary:not(:disabled) {
+  background: #3b82f6;
+}
+
+.ant-btn-primary:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.ant-input,
+.ant-input-number,
+.ant-select-selector {
+  @apply rounded-lg border-gray-300;
+}
+
+.ant-tag {
+  @apply font-medium;
+}
+
+a {
+  text-decoration: none !important;
+}
